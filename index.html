@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For Sans ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            padding-top: 100px;
+            color: white;
+        }
+        h1 {
+            font-size: 48px;
+        }
+        p {
+            font-size: 22px;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.6;
+        }
+        .heart {
+            font-size: 70px;
+            animation: beat 1s infinite;
+            margin: 20px;
+        }
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+        .hidden {
+            display: none;
+        }
+        input {
+            padding: 10px;
+            font-size: 18px;
+            border-radius: 20px;
+            border: none;
+            text-align: center;
+        }
+        button {
+            margin-top: 20px;
+            padding: 12px 28px;
+            font-size: 18px;
+            border-radius: 25px;
+            border: none;
+            background: white;
+            color: #ff4d6d;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #ffe6eb;
+        }
+    </style>
+</head>
+<body>
+
+<div id="lock">
+    <h1>🔒 Secret Love Page</h1>
+    <p>
+        Question for my Bubu 🥺❤️<br><br>
+        <b>What do you call your bubu?</b>
+    </p>
+    <input type="text" id="password" placeholder="Type here..." />
+    <br>
+    <button onclick="unlock()">Open 💖</button>
+</div>
+
+<div id="content" class="hidden">
+    <audio autoplay loop>
+        <source src="ghar.mp3" type="audio/mpeg">
+    </audio>
+
+    <h1>Hey Sans ❤️</h1>
+    <div class="heart">💖</div>
+
+    <p>
+        I know you’re angry… and I’m really sorry 😔<br><br>
+        But you are my HOME 🏠❤️<br>
+        My comfort, my peace, my happiness 🌸<br><br>
+        I miss your smile, your voice, and YOU 🥺<br>
+        I love you more than you’ll ever know ♾️❤️<br><br>
+        Thanks for making my day with the vlogs😍
+    </p>
+
+    <button onclick="alert('Smile now 🥹❤️ Your bubu loves you endlessly!')">
+        Click Me 💌
+    </button>
+</div>
+
+<script>
+    function unlock() {
+        const pwd = document.getElementById("password").value;
+        if (pwd === "Bandar") {
+            document.getElementById("lock").style.display = "none";
+            document.getElementById("content").classList.remove("hidden");
+        } else {
+            alert("Wrong answer 🥺 Try again, bubu ❤️");
+        }
+    }
+</script>
+
+</body>
+</html>
